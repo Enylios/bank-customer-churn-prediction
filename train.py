@@ -1,6 +1,6 @@
 """Train and compare baseline bank customer churn classifiers.
 
-Expected input: data/Churn_Modelling.csv
+Expected input: data/European_Bank_cleaned.csv
 Target: Exited (1 = churned, 0 = retained)
 
 Run:
@@ -34,7 +34,7 @@ from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
 ROOT = Path(__file__).resolve().parent
-DATA_PATH = ROOT / "data" / "Churn_Modelling.csv"
+DATA_PATH = ROOT / "data" / "European_Bank_cleaned.csv"
 MODEL_DIR = ROOT / "models"
 REPORT_DIR = ROOT / "reports"
 TARGET = "Exited"
@@ -85,7 +85,7 @@ def main() -> None:
     if not DATA_PATH.exists():
         raise FileNotFoundError(
             f"Dataset not found at {DATA_PATH}. Download it and save it as "
-            "'data/Churn_Modelling.csv'."
+            "'data/European_Bank_cleaned.csv'."
         )
 
     MODEL_DIR.mkdir(parents=True, exist_ok=True)

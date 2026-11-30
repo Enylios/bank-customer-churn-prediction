@@ -15,11 +15,12 @@ A machine-learning project to estimate retail banking customer churn risk, compa
 ```text
 bank-customer-churn-prediction/
 ├── data/
-│   └── .gitkeep
+│   └── European_Bank_cleaned.csv  # add the cleaned dataset here
 ├── models/
-│   └── .gitkeep
+│   └── model_metadata.json
 ├── reports/
-│   └── .gitkeep
+│   ├── model_comparison.csv
+│   └── feature_importance.csv
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
@@ -64,6 +65,10 @@ After a successful run:
 - `reports/feature_importance.csv` — permutation importance.
 
 Generated artifacts are ignored by Git by default.
+
+## Baseline results
+
+The training workflow was run on the supplied 10,000-row cleaned dataset using a stratified 80/20 split (2,000-row test set). The best model by ROC-AUC was **Gradient Boosting** (ROC-AUC: **0.8681**; accuracy: **0.8685**; precision: **0.7951**; recall: **0.4767**; F1: **0.5960**). Random Forest achieved ROC-AUC **0.8641** and higher churn recall (**0.6462**), so model choice depends on the cost of missed churners versus false alerts. These are baseline results on one random split, not production guarantees.
 
 ## Modeling notes
 - Uses a stratified 80/20 train-test split.

@@ -1,0 +1,25 @@
+{
+  "model_name": "Gradient Boosting",
+  "target": "Exited",
+  "threshold": 0.5,
+  "input_features": [
+    "CreditScore",
+    "Geography",
+    "Gender",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary"
+  ],
+  "engineered_features": [
+    "BalanceSalaryRatio",
+    "ProductDensity",
+    "EngagementProduct",
+    "AgeTenure"
+  ],
+  "random_state": 42,
+  "test_size": 0.2
+}

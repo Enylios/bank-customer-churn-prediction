@@ -57,6 +57,10 @@ pip install -r requirements.txt
 python train.py
 ```
 
+## Research paper
+
+A project research paper describing the dataset, methodology, model comparison, results, limitations, and references is available at [`research/RESEARCH_PAPER.md`](research/RESEARCH_PAPER.md).
+
 ## Outputs
 After a successful run:
 - `models/churn_model.joblib` — selected fitted preprocessing/model pipeline.

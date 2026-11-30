@@ -27,11 +27,11 @@ bank-customer-churn-prediction/
 ```
 
 ## Dataset
-Place the Bank Customer Churn / Churn Modelling CSV at `data/Churn_Modelling.csv`. The target column is `Exited`. Expected predictors include `CreditScore`, `Geography`, `Gender`, `Age`, `Tenure`, `Balance`, `NumOfProducts`, `HasCrCard`, `IsActiveMember`, and `EstimatedSalary`.
+Place the Bank Customer Churn / European Bank CSV at `data/European_Bank_cleaned.csv`. The target column is `Exited`. Expected predictors include `CreditScore`, `Geography`, `Gender`, `Age`, `Tenure`, `Balance`, `NumOfProducts`, `HasCrCard`, `IsActiveMember`, and `EstimatedSalary`.
 
-Dataset source supplied in the project brief: [Google Drive dataset](https://drive.google.com/file/d/1TpMEWG4De0sD_P7_VJ7HtjT_89jlJHpQ/view?usp=drive_link).
+The supplied file contains 10,000 rows. The cleaned public copy removes `CustomerId`, `Surname`, and the constant `Year` column; no missing values or duplicate rows were found. The target distribution is 79.63% retained and 20.37% churned.
 
-**Do not commit customer-level data or sensitive/private records.** Data files are excluded from Git by default.
+The cleaned dataset contains model features and the `Exited` target only. Customer identifiers and surnames are excluded. The `.gitignore` allows only `data/European_Bank_cleaned.csv` to be committed; other data files remain ignored.
 
 ## Setup
 Python 3.10+ is recommended.

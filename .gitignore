@@ -11,10 +11,10 @@ env/
 # Data and customer records
 data/*
 !data/.gitkeep
-!data/European_Bank_cleaned.csv
 *.csv
 *.xlsx
 *.xls
+!data/European_Bank_cleaned.csv
 
 # Trained models and generated outputs
 models/*

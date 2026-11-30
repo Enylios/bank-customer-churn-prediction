@@ -11,6 +11,7 @@ env/
 # Data and customer records
 data/*
 !data/.gitkeep
+!data/European_Bank_cleaned.csv
 *.csv
 *.xlsx
 *.xls
